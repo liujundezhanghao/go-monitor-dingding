@@ -1,0 +1,16 @@
+# 配置文件（含敏感信息）
+.env
+
+# 编译产物
+monitor
+monitor.exe
+cmd/monitor/monitor
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
